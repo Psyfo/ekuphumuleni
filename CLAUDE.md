@@ -48,10 +48,8 @@ server-component `page.tsx` that reads with try/catch fallback.
 
 ## Scripts that touch a database
 Always use the npm scripts, which run through Doppler with the right config:
-`npm run migrate` / `migrate:staging` / `migrate:production`, and the one-off Sanity import
-`cms:import` / `cms:import:staging` / `cms:import:production` (refuses to overwrite existing
-content unless `CMS_IMPORT_REPLACE=yes`). After importing into a running server, restart it
-so its cache is cleared. `cms:owner` / `cms:owner:staging` / `cms:owner:production -- <email>`
+`npm run migrate` / `migrate:staging` / `migrate:production`. Content changed by a script
+(not through /admin) only shows after the server restarts, because reads are cached. `cms:owner` / `cms:owner:staging` / `cms:owner:production -- <email>`
 gives someone an owner account (the only way to make the first one).
 
 ## Emails

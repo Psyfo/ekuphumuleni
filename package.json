@@ -16,9 +16,6 @@
         "migrate": "doppler run -p ekuphumuleni -c dev -- payload migrate",
         "migrate:staging": "doppler run -p ekuphumuleni -c stg -- node scripts/with-external-db.mjs payload migrate",
         "migrate:production": "doppler run -p ekuphumuleni -c prd -- node scripts/with-external-db.mjs payload migrate",
-        "cms:import": "doppler run -p ekuphumuleni -c dev -- payload run scripts/payload/import-from-sanity.ts",
-        "cms:import:staging": "doppler run -p ekuphumuleni -c stg -- node scripts/with-external-db.mjs payload run scripts/payload/import-from-sanity.ts",
-        "cms:import:production": "doppler run -p ekuphumuleni -c prd -- node scripts/with-external-db.mjs payload run scripts/payload/import-from-sanity.ts",
         "cms:owner": "doppler run -p ekuphumuleni -c dev -- payload run scripts/payload/create-owner.ts",
         "cms:owner:staging": "doppler run -p ekuphumuleni -c stg -- node scripts/with-external-db.mjs payload run scripts/payload/create-owner.ts",
         "cms:owner:production": "doppler run -p ekuphumuleni -c prd -- node scripts/with-external-db.mjs payload run scripts/payload/create-owner.ts"
@@ -40,7 +37,6 @@
         "stripe": "^22.2.3"
     },
     "devDependencies": {
-        "@sanity/client": "^7.28.0",
         "@tailwindcss/postcss": "^4",
         "@types/node": "^25.9.1",
         "@types/react": "^19.2.7",
