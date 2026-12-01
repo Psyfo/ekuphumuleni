@@ -51,6 +51,8 @@ hard-coded fallbacks, and the 2026 aesthetic overhaul (six phases) has landed:
 
 In November 2026 the CMS moved from Sanity's hosted service to self-hosted Payload. Every
 field, label and help text came across unchanged, and the pages render the same content.
+The Sanity project was retired on 1 December 2026; a full final export (every document and
+photo) is kept in the client's Google Drive folder under Website Assets.
 
 **Content freshness:** pages render on request and cache what they read from the CMS until
 an editor presses Save, so edits appear on the site straight away with no redeploy. The
@@ -94,7 +96,6 @@ npm run migrate:create -- x   # new database migration from config changes (comm
 npm run migrate               # apply migrations to the dev database
 npm run migrate:staging       # ...to staging (production applies its own at start-up)
 npm run generate:types        # regenerate src/payload-types.ts
-npm run cms:import            # one-off Sanity import (also :staging / :production)
 npm run cms:owner -- <email>  # give someone an owner account (also :staging / :production)
 ```
 
